@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "sinplyx.session-usage",
+	"version": "0.1.0",
+	"title": "Session Usage",
+	"description": "A session side pane showing the conversation's generation speed, cache utilization and cost."
+}
